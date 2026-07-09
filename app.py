@@ -122,7 +122,7 @@ with tab_analysis:
         
         # Matplotlib for scatter + centroids
         fig, ax = plt.subplots(figsize=(7, 5))
-        fig.patch.set_facecolor('transparent') # Looks great in dark/light mode
+        fig.patch.set_facecolor('none') # Matplotlib uses 'none' for transparency # Looks great in dark/light mode
         
         cmap = plt.get_cmap('tab10')
         for i in range(k_value):
